@@ -1,0 +1,8 @@
+{
+  "name": "retro",
+  "version": "0.1.0",
+  "description": "Human-gated session retrospective: capture a session's learnings and write only what you approve into the files your agent already loads.",
+  "author": { "name": "Hewon Jeong" },
+  "homepage": "https://github.com/hewonjeong/retro",
+  "license": "MIT"
+}

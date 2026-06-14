@@ -1,0 +1,11 @@
+{
+  "name": "retro",
+  "owner": { "name": "Hewon Jeong", "url": "https://github.com/hewonjeong" },
+  "plugins": [
+    {
+      "name": "retro",
+      "source": "./",
+      "description": "Human-gated session retrospective: capture a session's learnings and write only what you approve into the files your agent already loads."
+    }
+  ]
+}
